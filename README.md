@@ -9,7 +9,7 @@ You can download the newest release at https://www.python.org/downloads/
 ### Packages
 Before script execution, you need to install `requests` library:
 ```bash
-$ python3 install requests
+$ python3 -m pip install requests
 ```
 
 ## Usage
